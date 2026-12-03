@@ -20,7 +20,7 @@ export default async function ProjectsPage() {
             <div className="mb-12">
                 <h1 className="mb-4 text-4xl font-bold tracking-tight">Projects</h1>
                 <p className="text-lg text-muted-foreground">
-                    A collection of projects I've built and contributed to.
+                    A collection of projects I&apos;ve built and contributed to.
                 </p>
             </div>
 

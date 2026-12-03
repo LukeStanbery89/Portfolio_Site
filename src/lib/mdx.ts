@@ -51,7 +51,7 @@ export async function getProjectBySlug(slug: string): Promise<Project | null> {
             content,
             ...(data as ProjectMetadata),
         };
-    } catch (error) {
+    } catch {
         return null;
     }
 }
@@ -109,7 +109,7 @@ export async function getBlogPostBySlug(slug: string): Promise<BlogPost | null> 
             readingTime: stats.text,
             ...(data as BlogMetadata),
         };
-    } catch (error) {
+    } catch {
         return null;
     }
 }

@@ -19,16 +19,15 @@ export function Header() {
     const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
     const pathname = usePathname();
 
-    // Close mobile menu on route change
-    React.useEffect(() => {
-        setMobileMenuOpen(false);
-    }, [pathname]);
-
     return (
         <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
             <nav className="container flex h-16 items-center justify-between">
                 {/* Logo */}
-                <Link href="/" className="flex items-center space-x-2">
+                <Link
+                    href="/"
+                    className="flex items-center space-x-2"
+                    onClick={() => setMobileMenuOpen(false)}
+                >
                     <span className="text-xl font-bold">LS</span>
                 </Link>
 
@@ -77,6 +76,7 @@ export function Header() {
                             <Link
                                 key={item.href}
                                 href={item.href}
+                                onClick={() => setMobileMenuOpen(false)}
                                 className={cn(
                                     "text-sm font-medium transition-colors hover:text-primary",
                                     pathname === item.href

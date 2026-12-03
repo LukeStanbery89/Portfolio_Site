@@ -38,7 +38,7 @@ export default async function Home() {
             <section className="mb-16 md:mb-24">
                 <div className="mx-auto max-w-3xl text-center">
                     <h1 className="mb-4 text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-                        Hi, I'm <span className="text-primary">Luke Stanbery</span>
+                        Hi, I&apos;m <span className="text-primary">Luke Stanbery</span>
                     </h1>
                     <p className="mb-8 text-lg text-muted-foreground md:text-xl">
                         Software Engineer building modern web applications with Next.js, React, and TypeScript
