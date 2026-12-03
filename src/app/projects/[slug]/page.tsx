@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Github, ArrowLeft } from "lucide-react";
+import { ExternalLink, ArrowLeft } from "lucide-react";
+import { GithubIcon } from "@/components/icons/brand";
 import { getAllProjects, getProjectBySlug } from "@/lib/mdx";
 
 type Props = {
@@ -117,7 +118,7 @@ export default async function ProjectPage({ params }: Props) {
                         {project.githubUrl && (
                             <Button asChild variant="outline">
                                 <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                                    <Github className="mr-2 h-4 w-4" />
+                                    <GithubIcon className="mr-2 h-4 w-4" />
                                     View Source
                                 </Link>
                             </Button>

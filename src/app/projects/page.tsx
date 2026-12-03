@@ -3,7 +3,8 @@ import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { GithubIcon } from "@/components/icons/brand";
 import { getAllProjects } from "@/lib/mdx";
 
 export const metadata: Metadata = {
@@ -69,7 +70,7 @@ export default async function ProjectsPage() {
                                     {project.githubUrl && (
                                         <Button asChild variant="outline" size="sm">
                                             <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                                                <Github className="mr-2 h-4 w-4" />
+                                                <GithubIcon className="mr-2 h-4 w-4" />
                                                 Code
                                             </Link>
                                         </Button>

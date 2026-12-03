@@ -1,19 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import { Github, Linkedin, ArrowUp } from "lucide-react";
+import { ArrowUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { GithubIcon, LinkedinIcon } from "@/components/icons/brand";
 
 const socialLinks = [
     {
         name: "GitHub",
         href: "https://github.com/LukeStanbery89",
-        icon: Github,
+        icon: GithubIcon,
     },
     {
         name: "LinkedIn",
         href: "https://www.linkedin.com/in/luke-s-7b75a128/",
-        icon: Linkedin,
+        icon: LinkedinIcon,
     },
 ];
 
